@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Phishing Detector",
+  "version": "1.0",
+  "description": "Uses AI to check if a URL is a phishing link.",
+  "permissions": [
+    "tabs",        
+    "activeTab",   
+    "storage",     
+    "alarms",      
+    "notifications"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:5000/*" 
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "icons": {
+    "128": "icon.png"
+  }
+}
