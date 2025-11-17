@@ -42,6 +42,7 @@ def extract_features(url):
 urls_to_test = [
     'https://google.com',
     'https://gemini.com',
+    'https://gemini.google.com/',
     'http://login-verify-account-bank.com/',
     'https://github.com' 
     # A fake bad one
